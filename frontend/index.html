@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ma Collection de Jeux Vidéo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🎮 Ma Collection de Jeux Vidéo</h1>
+
+<!-- FORMULAIRE CRUD -->
+<h2>Ajouter / Modifier un jeu</h2>
+
+<form id="gameForm">
+
+    <label for="title">Titre *</label>
+    <input type="text" id="title" placeholder="Ex: League of Legends">
+
+    <label for="genre">Genre *</label>
+    <select id="genre">
+        <option value="">-- Choisir un genre --</option>
+        <option value="Action">Action</option>
+        <option value="Aventure">Aventure</option>
+        <option value="RPG">RPG</option>
+        <option value="Stratégie">Stratégie</option>
+        <option value="FPS">FPS</option>
+        <option value="Course">Course</option>
+        <option value="Sport">Sport</option>
+        <option value="Simulation">Simulation</option>
+    </select>
+
+    <label for="platform">Plateforme *</label>
+    <select id="platform">
+        <option value="">-- Choisir une plateforme --</option>
+        <option value="PC">PC</option>
+        <option value="PS5">PS5</option>
+        <option value="PS4">PS4</option>
+        <option value="Xbox One">Xbox One</option>
+        <option value="Xbox Series">Xbox Series</option>
+        <option value="Switch">Nintendo Switch</option>
+        <option value="Mobile">Mobile</option>
+    </select>
+
+    <label for="publisher">Éditeur</label>
+    <input type="text" id="publisher">
+
+    <label for="developer">Développeur</label>
+    <input type="text" id="developer">
+
+    <label for="releaseYear">Année de sortie</label>
+    <input type="number" id="releaseYear">
+
+    <label for="metacritic">Score Metacritic</label>
+    <input type="number" id="metacritic">
+
+    <label for="hoursPlayed">Heures jouées</label>
+    <input type="number" id="hoursPlayed">
+
+    <div class="switch-container">
+        <label class="switch">
+            <input type="checkbox" id="completed">
+            <span class="slider"></span>
+        </label>
+        <span class="switch-label">Terminé ?</span>
+    </div>
+
+    <button type="submit">Ajouter</button>
+</form>
+
+<!-- RECHERCHE -->
+<h2>🔎 Recherche</h2>
+
+<div id="search-box">
+    <input type="text" id="searchTitle" placeholder="Rechercher un titre">
+
+    <select id="searchGenre">
+        <option value="">Genre...</option>
+        <option value="Action">Action</option>
+        <option value="Aventure">Aventure</option>
+        <option value="RPG">RPG</option>
+        <option value="FPS">FPS</option>
+    </select>
+
+    <select id="searchPlatform">
+        <option value="">Plateforme...</option>
+        <option value="PC">PC</option>
+        <option value="PS5">PS5</option>
+        <option value="Switch">Switch</option>
+        <option value="Xbox One">Xbox One</option>
+    </select>
+
+    <button onclick="searchGames()">Rechercher</button>
+    <button onclick="loadGames()">Réinitialiser</button>
+</div>
+
+<!-- STATISTIQUES -->
+<h2>📊 Statistiques</h2>
+<div id="statsBox">
+    Chargement...
+</div>
+
+<!-- LISTE DES JEUX -->
+<h2>📋 Liste des jeux</h2>
+<div id="gameList"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

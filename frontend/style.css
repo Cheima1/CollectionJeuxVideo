@@ -1,0 +1,194 @@
+:root {
+    --lilas: #b388eb;
+    --lilas-fonce: #7a4cc7;
+    --blanc-casse: #f7f3f9;
+    --noir-doux: #2a2a2a;
+}
+
+body {
+    background-color: var(--blanc-casse);
+    color: var(--noir-doux);
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 30px;
+    color: var(--lilas-fonce);
+    font-size: 2.5rem;
+}
+
+/* FORMULAIRES */
+form, #search-box, #statsBox {
+    width: 400px;
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    text-align: left;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 2px solid var(--lilas);
+    border-radius: 8px;
+    background: var(--blanc-casse);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: var(--lilas-fonce);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--lilas);
+}
+
+/* LISTE DES JEUX */
+#gameList {
+    width: 70%;
+    margin: 20px auto;
+}
+
+.game-item {
+    background: white;
+    padding: 15px;
+    margin: 12px auto;
+    border-radius: 10px;
+    border-left: 6px solid var(--lilas-fonce);
+    width: 70%;
+    text-align: left;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.edit-btn, .delete-btn {
+    padding: 8px 15px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    color: white;
+}
+
+.edit-btn {
+    background-color: #6842c2;
+}
+
+.delete-btn {
+    background-color: #d9534f;
+}
+
+.delete-btn:hover {
+    background-color: #c9302c;
+}
+
+.edit-btn:hover {
+    background-color: #7a58e0;
+}
+.stats-section {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.stat-card {
+    background: white;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border-left: 5px solid var(--lilas);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+}
+
+.stat-label {
+    font-weight: bold;
+    color: var(--lilas-fonce);
+}
+
+.stat-value {
+    font-size: 1rem;
+    color: var(--noir-doux);
+}
+
+#statsBox h3 {
+    color: var(--lilas-fonce);
+    margin-bottom: 10px;
+}
+.switch-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* Le switch */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 26px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* Slider */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0;
+    right: 0; bottom: 0;
+
+    background-color: #ccc;
+    border-radius: 34px;
+    transition: .3s;
+}
+
+/* Bulle */
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 20px;
+    width: 20px;
+    left: 3px;
+    bottom: 3px;
+
+    background-color: white;
+    border-radius: 50%;
+    transition: .3s;
+}
+
+/* Quand ON → lilas */
+.switch input:checked + .slider {
+    background-color: var(--lilas);
+}
+
+/* Animation de la bulle */
+.switch input:checked + .slider:before {
+    transform: translateX(24px);
+}
+
+.switch-label {
+    font-weight: bold;
+    color: var(--lilas-fonce);
+}
